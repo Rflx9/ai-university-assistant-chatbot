@@ -1,0 +1,16 @@
+# ──────────────────────────────────────────────────────────────
+# requirements.txt — University Assistant Chatbot
+# Author: Anas Dhafer Alzahrani | github.com/Rflx9
+# ──────────────────────────────────────────────────────────────
+# Install with:
+#   pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────
+
+# Web Interface
+streamlit>=1.28.0           # Chat UI framework
+
+# NLP & Text Processing
+nltk>=3.8.1                 # Tokenization, stopwords, stemming
+
+# Data & Utilities
+numpy>=1.24.0               # Numerical operations (BoW vectors)

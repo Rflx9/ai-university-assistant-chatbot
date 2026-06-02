@@ -1,0 +1,229 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello", "hi", "hey", "good morning", "good afternoon",
+        "good evening", "howdy", "what's up", "greetings", "hi there",
+        "hello there", "hey there", "sup", "hiya"
+      ],
+      "responses": [
+        "Hello! I'm your University Assistant. How can I help you today?",
+        "Hi there! Welcome to the University Assistant. What can I do for you?",
+        "Hey! I'm here to help with any university-related questions. What do you need?"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "take care",
+        "farewell", "good night", "later", "exit", "quit", "thanks bye"
+      ],
+      "responses": [
+        "Goodbye! Have a great day and good luck with your studies!",
+        "See you later! Feel free to come back if you have more questions.",
+        "Take care! Best of luck with your academic journey!"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thank you so much", "thanks a lot",
+        "appreciate it", "that's helpful", "great thanks", "many thanks",
+        "cheers", "thx"
+      ],
+      "responses": [
+        "You're welcome! Is there anything else I can help you with?",
+        "Happy to help! Let me know if you need anything else.",
+        "Of course! Don't hesitate to ask if you have more questions."
+      ],
+      "context": ""
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "how do I register for courses", "course registration",
+        "how to enroll", "enrollment process", "register for classes",
+        "sign up for courses", "add a course", "drop a course",
+        "registration deadline", "when does registration open",
+        "how to add or drop", "registration period", "course enrollment"
+      ],
+      "responses": [
+        "📋 **Course Registration Process:**\n\n1. Log in to the **Student Portal** at portal.university.edu\n2. Navigate to **Academic → Course Registration**\n3. Search for your desired course by code or name\n4. Check prerequisites and seat availability\n5. Click **Enroll** and confirm your selection\n\n**Important Dates:**\n- Early Registration: 8 weeks before semester\n- Open Registration: 6 weeks before semester\n- Add/Drop Period: First 2 weeks of semester\n- Late Withdrawal: Until week 10 (with 'W' grade)\n\n⚠️ Always consult your academic advisor before registering.",
+        "📝 To register for courses:\n\n1. Access the **Student Portal**\n2. Go to **Registration → Add Courses**\n3. Select your courses and check for conflicts\n4. Submit your registration request\n\nNeed help with prerequisites or course conflicts? Ask me!"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "graduation_requirements",
+      "patterns": [
+        "graduation requirements", "how many credits to graduate",
+        "what do I need to graduate", "graduation checklist",
+        "degree requirements", "minimum GPA to graduate",
+        "how to apply for graduation", "graduation application",
+        "credits needed", "graduate requirements", "finish my degree"
+      ],
+      "responses": [
+        "🎓 **Graduation Requirements:**\n\n**Credit Hours:**\n- Minimum: **132 credit hours**\n- Core Requirements: 42 hours\n- Major Requirements: 60 hours\n- Electives: 30 hours\n\n**GPA Requirements:**\n- Minimum Cumulative GPA: **2.0**\n- Minimum Major GPA: **2.5**\n\n**Other Requirements:**\n- Complete an internship (3 credit hours)\n- Senior Capstone Project\n- No pending 'Incomplete' grades\n\n**Application Process:**\n1. Apply through Student Portal (semester before graduation)\n2. Submit Graduation Application form\n3. Meet with your advisor for final audit\n4. Pay graduation fee\n\n📅 Application deadline: 10th week of your final semester."
+      ],
+      "context": ""
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": [
+        "academic calendar", "semester dates", "when does semester start",
+        "when does semester end", "final exam schedule", "exam dates",
+        "holidays", "semester schedule", "academic schedule",
+        "spring semester", "fall semester", "summer semester",
+        "when is registration", "class schedule"
+      ],
+      "responses": [
+        "📅 **Academic Calendar 2024–2025:**\n\n**Fall Semester:**\n- Classes Begin: September 1\n- Last Day to Add/Drop: September 14\n- Mid-term Exams: October 20–24\n- Last Day of Classes: December 13\n- Final Exams: December 16–20\n\n**Spring Semester:**\n- Classes Begin: January 20\n- Last Day to Add/Drop: February 2\n- Mid-term Exams: March 10–14\n- Spring Break: March 17–21\n- Last Day of Classes: May 9\n- Final Exams: May 12–16\n\n**Summer Session:**\n- Session I: June 2 – July 11\n- Session II: July 14 – August 22\n\n📌 Full calendar available on the university website."
+      ],
+      "context": ""
+    },
+    {
+      "tag": "gpa",
+      "patterns": [
+        "how to calculate GPA", "GPA calculation", "what is GPA",
+        "grading system", "grade points", "how is GPA calculated",
+        "improve my GPA", "minimum GPA", "good GPA", "GPA scale",
+        "letter grades", "grade scale", "transcript"
+      ],
+      "responses": [
+        "📊 **Grading System & GPA Scale:**\n\n| Grade | Points | Percentage |\n|-------|--------|------------|\n| A+    | 4.0    | 95–100%    |\n| A     | 4.0    | 90–94%     |\n| B+    | 3.5    | 85–89%     |\n| B     | 3.0    | 80–84%     |\n| C+    | 2.5    | 75–79%     |\n| C     | 2.0    | 70–74%     |\n| D+    | 1.5    | 65–69%     |\n| D     | 1.0    | 60–64%     |\n| F     | 0.0    | Below 60%  |\n\n**GPA Formula:**\nGPA = Σ(Grade Points × Credit Hours) ÷ Total Credit Hours\n\n💡 **Tips to Improve GPA:**\n- Attend all classes\n- Visit office hours\n- Form study groups\n- Use the Academic Support Center"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "financial_aid",
+      "patterns": [
+        "financial aid", "scholarship", "tuition fees", "payment",
+        "fee payment", "how to pay tuition", "scholarship application",
+        "financial assistance", "student loan", "grants",
+        "bursary", "tuition cost", "how much is tuition"
+      ],
+      "responses": [
+        "💰 **Financial Aid & Scholarships:**\n\n**Types of Aid Available:**\n- Merit-Based Scholarships (GPA ≥ 3.5)\n- Need-Based Financial Aid\n- Athletic Scholarships\n- Research Assistantships\n\n**Application Process:**\n1. Complete the FAFSA (or local equivalent)\n2. Submit to Financial Aid Office by **March 1**\n3. Review your aid package\n4. Accept/decline within 30 days\n\n**Tuition Payment:**\n- Due: 2 weeks before semester start\n- Payment plans available (3 or 6 installments)\n- Online payment: Student Portal → Finances\n\n📞 Financial Aid Office: fin.aid@university.edu\n🏢 Location: Administration Building, Room 105"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library", "library hours", "library resources",
+        "borrow books", "library access", "study rooms",
+        "library database", "research resources", "e-books",
+        "library card", "return books", "library reservation"
+      ],
+      "responses": [
+        "📚 **University Library:**\n\n**Hours:**\n- Monday–Thursday: 7:00 AM – 11:00 PM\n- Friday: 7:00 AM – 6:00 PM\n- Saturday: 9:00 AM – 8:00 PM\n- Sunday: 12:00 PM – 10:00 PM\n\n**Services:**\n- Book borrowing (21-day loan period)\n- Online databases & e-journals\n- Study rooms (book via Student Portal)\n- Printing & scanning\n- Research assistance\n- Interlibrary loans\n\n**Online Resources:**\n- IEEE Xplore, ACM Digital Library\n- JSTOR, ScienceDirect\n- Access with your student ID at library.university.edu\n\n📧 library@university.edu"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "student_services",
+      "patterns": [
+        "student services", "counseling", "mental health",
+        "health center", "campus health", "student support",
+        "disability services", "tutoring", "career center",
+        "job placement", "internship help", "advising",
+        "student affairs", "campus resources"
+      ],
+      "responses": [
+        "🎓 **Student Services Available:**\n\n**Academic Support:**\n- Tutoring Center (free for all students)\n- Writing Center — essay & report help\n- Math Lab — drop-in sessions daily\n- Academic Advisor meetings\n\n**Health & Wellness:**\n- Campus Health Clinic (Mon–Fri, 8AM–5PM)\n- Counseling & Psychological Services\n- Mental Health Hotline: Available 24/7\n\n**Career Development:**\n- Career Center — resume, interviews, job search\n- Internship placement program\n- Alumni networking events\n- Annual Career Fair (Spring semester)\n\n**Other Services:**\n- International Student Office\n- Disability & Accessibility Services\n- Student Housing Office\n- Campus Shuttle Service\n\n📍 Student Services Hub: Student Center, Floor 2"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "it_support",
+      "patterns": [
+        "IT support", "technical help", "wifi", "internet",
+        "student email", "university email", "password reset",
+        "login problem", "portal not working", "software access",
+        "microsoft office", "VPN", "computer lab", "tech support"
+      ],
+      "responses": [
+        "💻 **IT Support & Technical Services:**\n\n**Student Email & Accounts:**\n- Student email format: studentID@student.university.edu\n- Account activated within 24h of enrollment\n- Password reset: portal.university.edu/reset\n\n**Software Available Free:**\n- Microsoft Office 365\n- MATLAB, AutoCAD\n- Adobe Creative Suite\n- Antivirus software\n\n**Campus WiFi:**\n- Network: UniSecure\n- Login with your student credentials\n\n**Computer Labs:**\n- Engineering Building: 24/7 with ID\n- Library Lab: During library hours\n- Student Center Lab: 8AM–10PM\n\n📞 IT Helpdesk: it.help@university.edu\n☎️ Phone: ext. 4357 (HELP)\n🕐 Hours: Mon–Fri, 8AM–8PM"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "course_info",
+      "patterns": [
+        "course information", "course details", "tell me about a course",
+        "what courses are available", "CS courses", "AI courses",
+        "computer science curriculum", "course description",
+        "course prerequisites", "course credit hours", "syllabus"
+      ],
+      "responses": [
+        "📖 **Course Information:**\n\nTo get specific course details, please provide the course code (e.g., CS301).\n\n**Popular CS/AI Courses:**\n\n| Code  | Course Name                  | Credits |\n|-------|------------------------------|---------|\n| CS101 | Intro to Programming         | 3       |\n| CS201 | Data Structures              | 3       |\n| CS301 | Algorithms                   | 3       |\n| CS401 | Machine Learning             | 3       |\n| AI301 | Artificial Intelligence      | 3       |\n| AI401 | Deep Learning                | 3       |\n| CS350 | Database Systems             | 3       |\n| CS360 | Software Engineering         | 3       |\n\n💡 Full course catalog available on the Student Portal under **Academics → Course Catalog**."
+      ],
+      "context": ""
+    },
+    {
+      "tag": "academic_policies",
+      "patterns": [
+        "academic policies", "attendance policy", "late submission",
+        "plagiarism policy", "academic integrity", "cheating",
+        "academic warning", "probation", "dismissal policy",
+        "appeal process", "grade appeal", "repeat course",
+        "academic rules", "code of conduct"
+      ],
+      "responses": [
+        "📜 **Academic Policies:**\n\n**Attendance:**\n- Maximum absences: **25%** of class sessions\n- Exceeding limit = automatic 'DN' (Denied) grade\n- Medical absences require official documentation\n\n**Academic Integrity:**\n- Plagiarism and cheating result in an 'F' grade\n- Second violation: academic suspension\n- All work must be original and properly cited\n\n**Grade Appeals:**\n1. Contact instructor within 1 week of grade posting\n2. If unresolved, submit formal appeal to department\n3. Final appeals go to Academic Appeals Committee\n\n**Academic Standing:**\n- Warning: GPA below 2.0 for one semester\n- Probation: GPA below 2.0 for two consecutive semesters\n- Dismissal: Probation without improvement\n\n📋 Full policy handbook: university.edu/policies"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "housing",
+      "patterns": [
+        "housing", "dormitory", "dorm", "student accommodation",
+        "on campus housing", "off campus", "room availability",
+        "housing application", "roommate", "residence hall",
+        "housing fees", "campus living"
+      ],
+      "responses": [
+        "🏠 **Student Housing:**\n\n**On-Campus Options:**\n- Freshman Dorms (mandatory for first-year students)\n- Upperclassman Apartments\n- Graduate Housing\n\n**Costs (per semester):**\n- Standard Double Room: $2,800\n- Single Room: $3,600\n- Studio Apartment: $4,200\n\n**What's Included:**\n- High-speed WiFi\n- Utilities\n- Weekly housekeeping\n- Access to common areas & gym\n\n**Application Process:**\n1. Apply via Student Portal → Housing\n2. Submit $200 housing deposit\n3. Preference form (room type, roommate)\n4. Assignment notification: 6 weeks before semester\n\n📧 housing@university.edu\n🏢 Housing Office: Residential Life Building"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "clubs_activities",
+      "patterns": [
+        "clubs", "student clubs", "extracurricular", "activities",
+        "student organizations", "join a club", "sports",
+        "student union", "events", "campus activities",
+        "volunteering", "student council"
+      ],
+      "responses": [
+        "🎉 **Student Clubs & Activities:**\n\n**Academic Clubs:**\n- AI & Robotics Club\n- Coding & Hackathon Club\n- Math Society\n- Engineering Society\n- Pre-Med Society\n\n**Cultural & Social:**\n- International Students Association\n- Cultural Exchange Club\n- Debate Club\n- Photography Society\n\n**Sports & Fitness:**\n- Basketball, Football, Tennis teams\n- Fitness Center (free for students)\n- Intramural Sports Leagues\n\n**How to Join:**\n1. Visit the Student Activities Fair (Week 2 of semester)\n2. Browse clubs at activities.university.edu\n3. Attend a meeting or contact the club directly\n\n💡 Starting a new club? Contact the Student Union!"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "internship",
+      "patterns": [
+        "internship", "co-op", "work experience", "industrial training",
+        "internship placement", "how to find internship",
+        "internship credit", "summer internship", "career fair",
+        "job opportunities", "part time job", "on campus job"
+      ],
+      "responses": [
+        "💼 **Internship & Career Opportunities:**\n\n**Internship Program:**\n- Required for graduation (3 credit hours)\n- Minimum duration: 8 weeks full-time\n- Must be in a relevant field\n- Supervisor evaluation required\n\n**How to Find Internships:**\n1. Visit the **Career Center** (Student Center, Room 210)\n2. Browse university job board: careers.university.edu\n3. Attend the **Annual Career Fair** (Spring semester)\n4. LinkedIn and campus recruitment events\n\n**Registration Process:**\n1. Find an approved internship\n2. Get supervisor and advisor approval\n3. Register for COOP 401 on Student Portal\n4. Submit weekly reports + final presentation\n\n**On-Campus Jobs:**\n- Research Assistant positions\n- Teaching Assistant roles\n- Administrative part-time roles\n\n📧 career@university.edu"
+      ],
+      "context": ""
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand that question. Could you rephrase it?\n\nI can help you with:\n- 📋 Course registration\n- 🎓 Graduation requirements\n- 📅 Academic calendar\n- 💰 Financial aid & scholarships\n- 📚 Library services\n- 💻 IT support\n- 🏠 Student housing\n- 📜 Academic policies\n\nWhat would you like to know?",
+        "I didn't quite catch that. Try asking about registration, graduation, schedules, financial aid, or student services!"
+      ],
+      "context": ""
+    }
+  ]
+}

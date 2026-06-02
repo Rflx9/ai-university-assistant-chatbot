@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "University Assistant Chatbot",
+    "version": "1.0.0",
+    "description": "An AI-powered chatbot for university-related queries",
+    "author": "Anas Dhafer Alzahrani",
+    "github": "https://github.com/Rflx9",
+    "linkedin": "https://linkedin.com/in/anas-zhr26",
+    "email": "anaas123190@gmail.com"
+  },
+  "nlp": {
+    "confidence_threshold": 0.35,
+    "max_history_length": 50,
+    "language": "english",
+    "stopwords_enabled": true,
+    "stemming_enabled": true
+  },
+  "ui": {
+    "theme": "dark",
+    "show_confidence": true,
+    "show_timestamps": true,
+    "typing_delay": 0.5,
+    "max_display_history": 20
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "log_file": "logs/chatbot.log",
+    "max_file_size_mb": 5,
+    "backup_count": 3
+  },
+  "paths": {
+    "intents_file": "data/intents.json",
+    "logs_dir": "logs",
+    "plots_dir": "plots"
+  }
+}
